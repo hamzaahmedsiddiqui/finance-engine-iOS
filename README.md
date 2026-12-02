@@ -150,7 +150,7 @@ func loadDashboard() async {
 }
 ```
 
-Account and transactions fetch simultaneously, not sequentially.
+Account and transactions are fetched simultaneously, not sequentially.
 
 ### SwiftUI + Protocol ViewModel
 
@@ -160,7 +160,7 @@ struct DashboardView<ViewModel: DashboardViewModelProtocol>: View {
 }
 ```
 
-The view is generic over the protocol — swap real or mock ViewModel without changing the view.
+The view is generic over the protocol — swap a real or mock ViewModel without changing the view.
 
 ---
 
@@ -179,8 +179,3 @@ git clone https://github.com/your-username/FinanceEngine.git
 cd FinanceEngine
 open FinanceEngine.xcodeproj
 ```
-
-Select a simulator or connected device and press `⌘R`. No third-party dependencies — no package resolution required.
-
----
-
